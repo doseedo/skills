@@ -1,5 +1,5 @@
 ---
-version: 0.1.18
+version: 0.1.19
 name: doseedo-audio
 description: |
   Separate a mix into stems (with per-stem MIDI), re-perform a song as a
@@ -111,6 +111,15 @@ every underlying job and `doo run <job> [--opt v] [file]` runs one directly
   https://api.doseedo.com/api/generate -H "X-API-Key: $DOO_API_KEY"
   -F midiFile=@part.mid -F instrument=<id> -F prompt=<id> -F duration=<s>
   -F bpm=<tempo> -F lyrics="[Instrumental]"`.
+- **How a part is PLAYED is its articulation, not its notes**: `--articulation
+  legato` (or `staccato`, `marcato`, `spiccato`, `espressivo`…) marks the
+  whole part; passages over beats, per-note accents and falls and a dB curve
+  are JSON: `--articulation '[{"style":"legato","from":0,"to":8},{"style":"staccato","from":8,"to":16}]'`.
+  On a preset the catalog marks `articulation`, that preset's articulation
+  model plays it. Cello and bari sax always play theirs. Any other preset
+  follows the lengths and accents. With no articulation, the render is
+  unchanged. In a score, each part has its own `articulation`, plus one for
+  the whole score underneath (a tutti swell).
 - **Several takes come back** for a pitched one-voice MIDI part
   (`takes[{url, rank, score}]`, best-first by a scorer; the CLI saves the top
   one; `seed` re-renders close to it). The model sometimes misses or changes a

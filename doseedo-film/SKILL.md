@@ -1,5 +1,5 @@
 ---
-version: 0.1.18
+version: 0.1.19
 name: doseedo-film
 description: |
   Score a film or video as an agent: doseedo watches the cut and hands you
