@@ -54,7 +54,7 @@ Ableton Live or REAPER session of the whole score.
 | 6. Sound design | `doo sound-design --prompt "heavy door slam in a stone hall" --kind hit` | 10 credits · ~20 s |
 | 7. Mix the cue | `doo run mix --from-job <render job_id> --style <style>` — pick the style for the picture: `cartoon-studio` for animation, `film-orchestral` (default hall) for drama, `film-orchestral-sections` (same hall, wider strings and winds, a fader per section; `--print-sections` = one WAV per section, summing to the mix), `film-scoring-stage` for TV / documentary, `film-epic-hybrid` for trailers; `--target-lufs` = the delivery loudness (delivery never limits), `--length-s` cuts it with an end fade | no credits · ~40 s |
 | 8. On the picture | `doo run score_to_picture --video-key film.mp4 --tracks '[{"audio_url":"<mix_url>","start_timecode":"01:00:11:21","name":"1M1"},{"audio_url":"door.wav","start_timecode":"01:00:15:18","role":"sfx"}]' --loudness web` (`--production-audio drop` to replace the soundtrack; local track files upload too) | no credits · ~20 s per minute |
-| 9. The session | `doo run session_from_stems --from-job <render job_id> --mix-job <mix job_id> --target logic` (or `ableton`, `reaper`) | no credits · 30–90 s |
+| 9. The session | `doo run session_from_stems --from-job <render job_id> --mix-job <mix job_id> --target logic` (or `ableton`, `reaper`; for the picture editor `premiere`, `finalcut` or `resolve`: the film on V1, every part a clip at its cue's timecode) | no credits · 30–90 s |
 
 `doo cost` / `doseedo_quote` prices step 5 before it runs; stop on `⚠ short`.
 
