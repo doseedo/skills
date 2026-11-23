@@ -66,8 +66,9 @@ Ableton Live or REAPER session of the whole score.
    the dialogue allow music. A composer may score one long cue where it
    proposes three; say what you chose and why. Its cues' energy and
    `suggested_bpm` are a guess from light and motion; the intensity decides.
-   How much music: an ad, a promo, a trailer or a music video is scored wall
-   to wall (first frame to end card); a dialogue drama is spotted.
+   How much music: a film is scored throughout (first frame to last) unless
+   its director asks for less; under dialogue or narration the music plays
+   under the voice, thin and low, and the delivery dips it under every line.
 3. **Intensity decides how hard and when; the picture decides what.**
    `cue_sheet.intensity` is the picture's energy (motion, cutting, camera,
    sound) in sections `{start_s, end_s, level, rel: low|medium|high|peak}`, and
