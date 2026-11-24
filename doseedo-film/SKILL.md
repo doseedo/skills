@@ -92,8 +92,10 @@ Ableton Live or REAPER session of the whole score.
 5. **Read the delivery report.** `report.tracks[]` shows where each cue
    landed and what was trimmed at the film's edges; `report.duck` how far the
    music sits under the lines; `report.loudness.final` the LUFS and true peak.
-   Delivery never limits: `short_of_target_lu` + `why_short` say when the
-   peaks stopped the program short; master the mix louder
+   Delivery sets ONE gain and a true-peak limiter takes the peaks, inside a
+   budget (`report.loudness.limiter`); it never rides the program. When the
+   budget stops it short, `short_of_target_lu` + `why_short` say so and
+   `dialogue_lufs` says how loud the lines play; master the mix louder
    (`doo run mix … --target-lufs -14`) if the target matters.
 6. **Hand over paths.** The scored video, the printmaster WAV, the M&E stem,
    the stems and the project: give the user the local paths, not raw JSON.
