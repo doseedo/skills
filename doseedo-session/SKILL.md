@@ -156,8 +156,8 @@ Upload ONLY when the server must read the audio (separation, transcription,
 cover, conversion, bounce) or the file is not on this machine (a phone):
 `doseedo_get_upload_url` → `curl -X PUT` → `doseedo_add_audio_to_session
 {audio_key}` → sha256 → `load_quick_sampler_sample {sample_path: "<sha256>"}`.
-Audio stored in a session stays lossless (WAV/AIFF/FLAC) only on Pro+; below
-Pro+ send Opus (`audio/ogg`) — or use the local-path ops above.
+Audio stored in a session stays lossless (WAV/AIFF/FLAC) only on Studio; below
+Studio send Opus (`audio/ogg`) — or use the local-path ops above.
 
 ### Plugins, live vs offline, bounce
 
